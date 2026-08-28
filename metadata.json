@@ -1,0 +1,6 @@
+{
+  "name": "KRISHNA STUDY WALLAH",
+  "description": "Educational platform for Krishna Study Wallah featuring study resources, English Zone, Knowledge Hub, Career Guidance, interactive quizzes, video library, and manual UPI membership system with admin verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
